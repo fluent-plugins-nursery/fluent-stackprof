@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.email         = ["sonots@gmail.com"]
   spec.summary       = %q{Tools for start/stop stackprof dynamically from outside of fluentd}
   spec.description   = spec.summary
-  spec.homepage      = "https://github.com/sonots/fluent-stackprof"
+  spec.homepage      = "https://github.com/fluent-plugins-nursery/fluent-stackprof"
   spec.license       = "MIT"
 
   spec.files         = `git ls-files -z`.split("\x0")
